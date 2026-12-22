@@ -1,1 +1,1 @@
-This folder contains the inventory of AWS resources and configurations assessed in the project.
+This folder contains risk mitigation strategies, recommended security controls, and remediation plans.
