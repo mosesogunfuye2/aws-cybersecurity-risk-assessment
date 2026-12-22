@@ -1,1 +1,1 @@
-This folder contains risk mitigation strategies, recommended security controls, and remediation plans.
+This folder contains the cybersecurity risk register, identified risks, likelihood, impact, and risk ratings.
