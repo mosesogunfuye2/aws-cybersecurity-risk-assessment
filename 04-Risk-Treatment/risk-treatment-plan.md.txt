@@ -1,0 +1,40 @@
+# AWS Cybersecurity Risk Treatment Plan
+
+## 1. Purpose
+
+This document outlines recommended actions for addressing the six hypothetical security risks identified in the simulated AWS environment assessment.
+
+The objective is to reduce security exposure, protect business information, and improve the confidentiality, integrity, and availability of cloud resources.
+
+## 2. Risk Treatment Decisions
+
+| Risk ID | Risk | Treatment Strategy | Recommended Action |
+|---|---|---|---|
+| R001 | Unrestricted SSH access | Mitigate | Restrict SSH access to trusted IP addresses or use AWS Systems Manager Session Manager. |
+| R002 | Excessive IAM permissions | Mitigate | Apply least privilege, review IAM policies, and enable MFA for human identities. |
+| R003 | Public S3 exposure | Mitigate | Enable S3 Block Public Access and review bucket policies and ACLs. |
+| R004 | Inadequate monitoring | Mitigate | Configure CloudWatch monitoring, log collection, and security alerts. |
+| R005 | Unpatched EC2 operating system | Mitigate | Establish a patch-management process and prioritize critical updates. |
+| R006 | Untested backup and recovery | Mitigate | Configure backup policies and conduct periodic restoration tests. |
+
+## 3. Implementation Priority
+
+1. Immediate attention: R001 and R003.
+2. High priority: R002 and R005.
+3. High priority: R004 and R006.
+
+## 4. Validation Requirements
+
+Recommended controls should not be considered effective until implementation and testing evidence is available.
+
+Validation should include:
+- Reviewing EC2 security group rules.
+- Inspecting IAM policies and permissions.
+- Checking S3 public-access settings.
+- Reviewing CloudWatch logs and alarms.
+- Confirming EC2 patch status.
+- Performing a backup restoration test.
+
+## 5. Project Limitation
+
+This is a simulated, scenario-based assessment. No live AWS resources were inspected or modified. The risks and recommended treatments are illustrative and require verification before being treated as actual findings.
